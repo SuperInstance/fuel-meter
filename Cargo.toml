@@ -1,0 +1,15 @@
+[package]
+name = "fuel-meter"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Fuel-metered execution primitives: atomic charge-before-work, hierarchical split/refund budgets with conservation invariant, deterministic cost tables, metered iteration, thread-safe shared fuel"
+repository = "https://github.com/SuperInstance/fuel-meter"
+homepage = "https://github.com/SuperInstance/fuel-meter"
+documentation = "https://docs.rs/fuel-meter"
+readme = "README.md"
+keywords = ["fuel", "budget", "metering", "interpreter", "execution"]
+categories = ["algorithms", "concurrency"]
+
+[dependencies]
